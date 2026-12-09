@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Unzipped challenge data (keep the zip in data/)
+*.xlsx
+!data/*.xlsx
+
+# Files generated when running the notebooks
+*.parquet/
+*.csv/
+*.json/
+sample_emp.*
+insta_profiles.json
+sunday_story_tags.csv
+insta_mutuals.csv
+ananya_story_views.csv
+spark-warehouse/
+metastore_db/
+derby.log
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
